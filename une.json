@@ -1,53 +1,53 @@
 {
  "schema_version": 1,
- "genere": "2026-12-04T08:57:01Z",
- "feed_genere": "2026-12-04T08:53:02Z",
+ "genere": "2026-12-05T08:57:01Z",
+ "feed_genere": "2026-12-05T08:53:02Z",
  "modele": "zai-org-glm-4.7",
  "gabarit": "valorisation_d_abord",
  "gabarit_modele": "zai-org-glm-4.7",
  "n_catalogue": 14,
  "chiffres": [
   {
-   "id": "valo:meteora",
-   "famille": "valorisation",
-   "valeur": "0,75×",
-   "libelle": "Meteora — P/F 7 j, rang 1 sur 8 dans le secteur DEX (1 = le multiple le plus bas)",
-   "contexte": "−78,4 % vs la médiane du secteur (3,46×) · capitalisation du jour ÷ fees du 04/12",
-   "source": "defi.json · valuation (fenetres.pf 7 j)",
-   "as_of": "2026-12-04T06:27:03Z",
-   "lien": "#valorisation",
-   "tag": "ecart"
-  },
-  {
-   "id": "valo:hyperliquid",
-   "famille": "valorisation",
-   "valeur": "9,14×",
-   "libelle": "Hyperliquid — P/F 7 j, rang 6 sur 7 dans le secteur PERP (1 = le multiple le plus bas)",
-   "contexte": "+238,5 % vs la médiane du secteur (2,70×) · capitalisation du jour ÷ fees du 04/12",
-   "source": "defi.json · valuation (fenetres.pf 7 j)",
-   "as_of": "2026-12-04T06:27:03Z",
-   "lien": "#valorisation",
-   "tag": "ecart"
-  },
-  {
    "id": "angle:EigenCloud",
    "famille": "angles_morts",
-   "valeur": "×21,1",
-   "libelle": "EigenCloud — le P/F passe de 119,14 (7 j) à 5,65 (1 an), et aucun réveil de l'agent n'en parle",
-   "contexte": "lst · 34 protocoles valorisés, 4 nommés par un réveil",
+   "valeur": "×21,0",
+   "libelle": "EigenCloud — le P/F passe de 94,07 (7 j) à 4,47 (1 an), et aucun réveil de l'agent n'en parle",
+   "contexte": "lst · 33 protocoles valorisés, 4 nommés par un réveil",
    "source": "defi.json · croisements (valuation × réveils, 0-LLM)",
-   "as_of": "2026-12-04T08:53:02Z",
+   "as_of": "2026-12-05T08:53:02Z",
    "lien": "#brief",
    "tag": "angle_mort"
   },
   {
+   "id": "valo:hyperliquid",
+   "famille": "valorisation",
+   "valeur": "7,45×",
+   "libelle": "Hyperliquid — P/F 7 j, rang 5 sur 6 dans le secteur PERP (1 = le multiple le plus bas)",
+   "contexte": "+328,2 % vs la médiane du secteur (1,74×) · capitalisation du jour ÷ fees du 05/12",
+   "source": "defi.json · valuation (fenetres.pf 7 j)",
+   "as_of": "2026-12-05T06:27:03Z",
+   "lien": "#valorisation",
+   "tag": "ecart"
+  },
+  {
+   "id": "valo:meteora",
+   "famille": "valorisation",
+   "valeur": "0,58×",
+   "libelle": "Meteora — P/F 7 j, rang 1 sur 8 dans le secteur DEX (1 = le multiple le plus bas)",
+   "contexte": "−79,2 % vs la médiane du secteur (2,79×) · capitalisation du jour ÷ fees du 05/12",
+   "source": "defi.json · valuation (fenetres.pf 7 j)",
+   "as_of": "2026-12-05T06:27:03Z",
+   "lien": "#valorisation",
+   "tag": "ecart"
+  },
+  {
    "id": "marche:defi_tvl",
    "famille": "marche",
-   "valeur": "62,60 G$",
+   "valeur": "57,90 G$",
    "libelle": "TVL de la DeFi (l'argent déposé dans les protocoles)",
    "contexte": "89 protocoles suivis",
    "source": "defi.json · macro (DefiLlama)",
-   "as_of": "2026-12-04T08:18:02Z",
+   "as_of": "2026-12-05T08:18:01Z",
    "lien": "#marche",
    "tag": "contexte"
   }
